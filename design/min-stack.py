@@ -1,11 +1,12 @@
 class MinStack:
+
     def __init__(self):
         self.st=[]
         self.minst=[]
 
     def push(self, value: int) -> None:
         self.st.append(value)
-        curmin=min(value,self.minst[-1] if self.minst else value)
+        curmin=min(value, self.minst[-1] if self.minst else value)
         self.minst.append(curmin)
 
     def pop(self) -> None:
