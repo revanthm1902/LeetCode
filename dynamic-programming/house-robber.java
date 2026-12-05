@@ -1,6 +1,6 @@
 class Solution {
     public int rob(int[] nums) {
-        int n=nums.length;
+                int n=nums.length;
         int[] dp=new int[n];
         if(n==0) return 0;
         if(n>=1) dp[0]=nums[0];
